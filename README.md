@@ -1,0 +1,25 @@
+# Five Laws Cap How Well Passive Quadratic Crystals Convert, Squeeze and Compress Light
+
+**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v1` (2026-12-29)  
+**Permanent record:** https://mathpreprints.org/JDXDV.PJRLF  
+**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25744628  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25744627
+
+## Abstract
+
+Quadratic nonlinear crystals double the frequency of light, squeeze its quantum noise and compress ultrashort pulses. How far can such a device go? We prove five laws for passive media whose quadratic response is lossless and permutation-symmetric. (1) In absorbing structures of any shape, second-harmonic generation with full pump depletion obeys closed-form ceilings strictly below one, set by two-photon absorption, by optical breakdown, or by the volume that the depleted pump field fills. Quantum frequency conversion with a fixed pump obeys a similar ceiling. (2) A degenerate parametric oscillator in a reciprocal medium without trapped lossless modes cannot reach threshold unless the local gain reaches the local loss. Below threshold, in canonical multi-port quantum models, the noise of squeezed and of entangled light has explicit floors, and with vacuum at the ports no squeezing survives if the gain-to-loss ratio is at most twice the thermal photon number. (3) The phase-coherent amplitude of sum-frequency conversion over a finite bandwidth has a closed-form ceiling if the coupling by the pump is below an explicit limit. Apart from a factor for the delay, this ceiling is less than one even in a lossless dielectric. (4) In lossless waveguides, the longitudinal share of the field energy and the material dispersion fix the ratio of group index to effective index. This gives a necessary condition for group-velocity matching and a ceiling for the nonlinear overlap of phase-matched forward modes. (5) In lossless envelope models with dispersion of definite sign, a pulse and its second harmonic have an explicit minimum joint duration at every propagation distance, and three-dimensional light bullets also a minimum volume. All 467 numerical tests respect the laws, and 24 published experiments give context.
+
+## Contents
+
+- `paper/quadratic_nonlinear_optics_five_laws_v1.pdf`: the paper (v1, 48 pages).
+- `paper/quadratic_nonlinear_optics_five_laws_v1.tex`: its LaTeX source.
+- `paper/fig1_law1_shg.pdf, paper/fig2_law2_qed.pdf, paper/fig3_law3_broadband.pdf, paper/fig4_law4_waveguides.pdf, paper/fig5_law5_bullets.pdf`: the figures.
+- `SHA256SUMS`: checksums of the files.
+
+## License
+
+- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+
+<!-- TIMESTAMP_PROOFS_START -->
+<!-- TIMESTAMP_PROOFS_END -->
