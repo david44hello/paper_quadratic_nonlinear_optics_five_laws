@@ -1,0 +1,34 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "QuadraticOpticsLaws.theorem1_manley_rowe",
+    "QuadraticOpticsLaws.theorem1A_tpa_ceiling",
+    "QuadraticOpticsLaws.theorem1B_breakdown_ceiling",
+    "QuadraticOpticsLaws.theorem1C_participation_volume_ceiling",
+    "QuadraticOpticsLaws.theorem1D_qfc_ceiling",
+    "QuadraticOpticsLaws.theorem1E_cavity_saturation",
+    "QuadraticOpticsLaws.theorem1E_exterior_strict",
+    "QuadraticOpticsLaws.theorem2A_opo_threshold",
+    "QuadraticOpticsLaws.theorem2B_squeezing_floors",
+    "QuadraticOpticsLaws.theorem2B_single_mode_opo_optima",
+    "QuadraticOpticsLaws.theorem2C_epr_floors",
+    "QuadraticOpticsLaws.theorem3_broadband_ceilings",
+    "QuadraticOpticsLaws.theorem3_sharpness_and_cmt",
+    "QuadraticOpticsLaws.corollary1_lossy_qpm_area_bound",
+    "QuadraticOpticsLaws.theorem4A_waveguide_identities",
+    "QuadraticOpticsLaws.theorem4B_gvm_floor",
+    "QuadraticOpticsLaws.theorem4C_nonlinear_overlap_ceiling",
+    "QuadraticOpticsLaws.theorem4C_transverse_dead_longitudinal",
+    "QuadraticOpticsLaws.theorem5_walkoff_gauge_and_C3",
+    "QuadraticOpticsLaws.theorem5A_envelope_floors",
+    "QuadraticOpticsLaws.theorem5B_envelope_floors",
+    "QuadraticOpticsLaws.theorem5C_pohozaev_virial"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -15,18 +15,28 @@ Quadratic nonlinear crystals double the frequency of light, squeeze its quantum 
 - `paper/quadratic_nonlinear_optics_five_laws_v1.pdf`: the paper (v1, 48 pages).
 - `paper/quadratic_nonlinear_optics_five_laws_v1.tex`: its LaTeX source.
 - `paper/fig1_law1_shg.pdf, paper/fig2_law2_qed.pdf, paper/fig3_law3_broadband.pdf, paper/fig4_law4_waveguides.pdf, paper/fig5_law5_bullets.pdf`: the figures.
+- `lean/`: partial Lean 4 formalization covering 22 compared statements (35 mapped declarations; start with [`lean/README.md`](lean/README.md) and [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md)).
+- `LICENSE`: copyright terms.
 - `SHA256SUMS`: checksums of the files.
+
+## Lean 4 verification
+
+Lean 4 source: https://github.com/david44hello/paper_quadratic_nonlinear_optics_five_laws/tree/main/lean
+
+Verified by Lean 4, `lake comparator`, and `nanoda 0.4.32` across 22 compared statements (6 direct and 16 conditional; 35 public declarations mapped in [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv)), using only Lean's three standard axioms. Theorem 5 (Law 5) and Corollary 1 are closed at the function/PDE level without assuming own-paper PDE steps (taking only cited literature results where stated), while 11 intermediate PDE and operator steps of this paper's own proof in Appendices A–D for Laws 1–4 are supplied as explicit typed hypotheses and remain outside Lean, together with stated printed sub-parts and numerical benchmarks. See [`lean/README.md`](lean/README.md) for the statement table and verification instructions, and [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md) for a guide to the proof.
 
 ## License
 
 - The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+- The Lean 4 formalization (`lean/`): Copyright (C) Dave Goel 2026–now. All rights reserved. See [`LICENSE`](LICENSE).
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs
 
 Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
 
-- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-29 08:05:56 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #982133** (`2026-12-29 08:17:40 UTC`)
+- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_quadratic_nonlinear_optics_five_laws/blob/main/timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](https://github.com/david44hello/paper_quadratic_nonlinear_optics_five_laws/blob/main/timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-29 08:05:56 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #982133** (`2026-12-29 08:17:40 UTC`)
+- **`lean_v1`** — [`timestamps/lean_v1/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_quadratic_nonlinear_optics_five_laws/blob/main/timestamps/lean_v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/lean_v1/SHA256SUMS.txt`](https://github.com/david44hello/paper_quadratic_nonlinear_optics_five_laws/blob/main/timestamps/lean_v1/SHA256SUMS.txt) (26 files: `lean/` formalization) | RFC 3161 (DigiCert): `2026-12-29 15:48:14 UTC` (verified) | Bitcoin (OpenTimestamps): Pending confirmation (submitted `2026-12-29 15:48 UTC`)
 
 Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
 

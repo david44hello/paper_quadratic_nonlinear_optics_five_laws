@@ -1,0 +1,92 @@
+-- Copyright (C) Dave Goel 2026--now. See LICENSE.
+module
+
+public import QuadraticOpticsLaws
+
+-- Compared headline declarations (22)
+#check @QuadraticOpticsLaws.theorem1_manley_rowe
+#print axioms QuadraticOpticsLaws.theorem1_manley_rowe
+#check @QuadraticOpticsLaws.theorem1A_tpa_ceiling
+#print axioms QuadraticOpticsLaws.theorem1A_tpa_ceiling
+#check @QuadraticOpticsLaws.theorem1B_breakdown_ceiling
+#print axioms QuadraticOpticsLaws.theorem1B_breakdown_ceiling
+#check @QuadraticOpticsLaws.theorem1C_participation_volume_ceiling
+#print axioms QuadraticOpticsLaws.theorem1C_participation_volume_ceiling
+#check @QuadraticOpticsLaws.theorem1D_qfc_ceiling
+#print axioms QuadraticOpticsLaws.theorem1D_qfc_ceiling
+#check @QuadraticOpticsLaws.theorem1E_cavity_saturation
+#print axioms QuadraticOpticsLaws.theorem1E_cavity_saturation
+#check @QuadraticOpticsLaws.theorem1E_exterior_strict
+#print axioms QuadraticOpticsLaws.theorem1E_exterior_strict
+#check @QuadraticOpticsLaws.theorem2A_opo_threshold
+#print axioms QuadraticOpticsLaws.theorem2A_opo_threshold
+#check @QuadraticOpticsLaws.theorem2B_squeezing_floors
+#print axioms QuadraticOpticsLaws.theorem2B_squeezing_floors
+#check @QuadraticOpticsLaws.theorem2B_single_mode_opo_optima
+#print axioms QuadraticOpticsLaws.theorem2B_single_mode_opo_optima
+#check @QuadraticOpticsLaws.theorem2C_epr_floors
+#print axioms QuadraticOpticsLaws.theorem2C_epr_floors
+#check @QuadraticOpticsLaws.theorem3_broadband_ceilings
+#print axioms QuadraticOpticsLaws.theorem3_broadband_ceilings
+#check @QuadraticOpticsLaws.theorem3_sharpness_and_cmt
+#print axioms QuadraticOpticsLaws.theorem3_sharpness_and_cmt
+#check @QuadraticOpticsLaws.corollary1_lossy_qpm_area_bound
+#print axioms QuadraticOpticsLaws.corollary1_lossy_qpm_area_bound
+#check @QuadraticOpticsLaws.theorem4A_waveguide_identities
+#print axioms QuadraticOpticsLaws.theorem4A_waveguide_identities
+#check @QuadraticOpticsLaws.theorem4B_gvm_floor
+#print axioms QuadraticOpticsLaws.theorem4B_gvm_floor
+#check @QuadraticOpticsLaws.theorem4C_nonlinear_overlap_ceiling
+#print axioms QuadraticOpticsLaws.theorem4C_nonlinear_overlap_ceiling
+#check @QuadraticOpticsLaws.theorem4C_transverse_dead_longitudinal
+#print axioms QuadraticOpticsLaws.theorem4C_transverse_dead_longitudinal
+#check @QuadraticOpticsLaws.theorem5_walkoff_gauge_and_C3
+#print axioms QuadraticOpticsLaws.theorem5_walkoff_gauge_and_C3
+#check @QuadraticOpticsLaws.theorem5A_envelope_floors
+#print axioms QuadraticOpticsLaws.theorem5A_envelope_floors
+#check @QuadraticOpticsLaws.theorem5B_envelope_floors
+#print axioms QuadraticOpticsLaws.theorem5B_envelope_floors
+#check @QuadraticOpticsLaws.theorem5C_pohozaev_virial
+#print axioms QuadraticOpticsLaws.theorem5C_pohozaev_virial
+
+-- Companion library declarations (13)
+#check @QuadraticOpticsLaws.theorem1_cardano_unique
+#print axioms QuadraticOpticsLaws.theorem1_cardano_unique
+#check @QuadraticOpticsLaws.theorem1_multi_constraint_tightening
+#print axioms QuadraticOpticsLaws.theorem1_multi_constraint_tightening
+#check @QuadraticOpticsLaws.theorem2_takagi_numerical_radius
+#print axioms QuadraticOpticsLaws.theorem2_takagi_numerical_radius
+#check @QuadraticOpticsLaws.theorem2B_adjoint_balance
+#print axioms QuadraticOpticsLaws.theorem2B_adjoint_balance
+#check @QuadraticOpticsLaws.theorem2B_spatial_realization_bridge
+#print axioms QuadraticOpticsLaws.theorem2B_spatial_realization_bridge
+#check @QuadraticOpticsLaws.theorem2C_adjoint_balances
+#print axioms QuadraticOpticsLaws.theorem2C_adjoint_balances
+#check @QuadraticOpticsLaws.theorem2C_spatial_realization_bridge
+#print axioms QuadraticOpticsLaws.theorem2C_spatial_realization_bridge
+#check @QuadraticOpticsLaws.theorem3_epsEff_decomp
+#print axioms QuadraticOpticsLaws.theorem3_epsEff_decomp
+#check @QuadraticOpticsLaws.theorem3_magnetic_exclusion
+#print axioms QuadraticOpticsLaws.theorem3_magnetic_exclusion
+#check @QuadraticOpticsLaws.theorem4C_transverse_overlap_ceiling
+#print axioms QuadraticOpticsLaws.theorem4C_transverse_overlap_ceiling
+#check @QuadraticOpticsLaws.theorem4A_dispersive_deriv
+#print axioms QuadraticOpticsLaws.theorem4A_dispersive_deriv
+#check @QuadraticOpticsLaws.theorem5A_component_floors
+#print axioms QuadraticOpticsLaws.theorem5A_component_floors
+#check @QuadraticOpticsLaws.theorem5B_component_floor
+#print axioms QuadraticOpticsLaws.theorem5B_component_floor
+
+-- Compiled non-vacuous witnesses (12)
+#print axioms QuadraticOpticsLaws.witnessSHGMaxwell_nontrivial
+#print axioms QuadraticOpticsLaws.witnessQFCMaxwell_nontrivial
+#print axioms QuadraticOpticsLaws.witnessDegenerateOPO_nontrivial
+#print axioms QuadraticOpticsLaws.witnessDegenerateQED_attains_squeezing
+#print axioms QuadraticOpticsLaws.witnessNonDegenerateEPR_attains_epr
+#print axioms QuadraticOpticsLaws.witnessBroadbandSFG_nontrivial
+#print axioms QuadraticOpticsLaws.witnessWaveguideMode_zeta
+#print axioms QuadraticOpticsLaws.witnessWaveguideBranch_nontrivial
+#print axioms QuadraticOpticsLaws.witnessEnvelope1D_nontrivial
+#print axioms QuadraticOpticsLaws.witnessEnvelope3D_nontrivial
+#print axioms QuadraticOpticsLaws.witnessLightBullet_nontrivial
+#print axioms QuadraticOpticsLaws.witnessLightBulletPDE_consistent

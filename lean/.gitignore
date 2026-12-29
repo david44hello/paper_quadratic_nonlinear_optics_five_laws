@@ -1,0 +1,4 @@
+/.lake/
+/versions/
+*.log
+__pycache__/
